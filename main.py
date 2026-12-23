@@ -1,28 +1,27 @@
-import os
+import sys
 
-def run_length_decode(input_path, output_path):
-    with open(input_path, 'r') as f:
+def main():
+    # Read the input file
+    with open('/input/0.in', 'r') as f:
         line = f.readline().strip()
     
-    result = []
+    # Parse the run-length encoded line
     i = 0
-    n = len(line)
-    while i < n:
+    result = []
+    while i < len(line):
         char = line[i]
         i += 1
-        # read count
+        # Parse the count (could be multiple digits)
         count_str = ''
-        while i < n and line[i].isdigit():
+        while i < len(line) and line[i].isdigit():
             count_str += line[i]
             i += 1
         count = int(count_str)
         result.append(char * count)
     
-    with open(output_path, 'w') as f:
+    # Write the output file
+    with open('/output/0.out', 'w') as f:
         f.write(''.join(result) + '\n')
 
 if __name__ == '__main__':
-    import sys
-    input_path = '/input/' + sys.argv[1] + '.in'
-    output_path = '/output/' + sys.argv[1] + '.out'
-    run_length_decode(input_path, output_path)
+    main()
