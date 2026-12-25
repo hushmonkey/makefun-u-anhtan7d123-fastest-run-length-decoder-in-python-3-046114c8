@@ -2,13 +2,15 @@
 
 Fastest run-length encoded line decoder in Python 3.13 — make.fun entry.
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--anhtan7d123--fastest--run--length--decoder--in--python--3--046114c8-blue)](https://make.fun/c/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/)
-[![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+Decodes one run-length encoded line (alternating byte + decimal count, e.g. `a3b2c1` → `aaabbc`) from `MAKEFUN_INPUT_DIR`/`/input` into `MAKEFUN_OUTPUT_DIR`/`/output`. Stdlib only, no network, deterministic.
+
+[![make.fun · u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/hushmonkey/makefun-u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/hushmonkey/makefun-u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
 
 ## Entry
 
-`main.py` decodes a single run-length encoded line (alternating byte + decimal count, e.g. `a3b2c1` → `aaabbc`) from `MAKEFUN_INPUT_DIR`/`/input` and writes the result to `MAKEFUN_OUTPUT_DIR`/`/output`. Stdlib only, no network, deterministic.
+`main.py` at the root selects python3.13 and is the entrypoint.
 
 ## Local grading
 

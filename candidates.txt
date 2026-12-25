@@ -1,9 +1,0 @@
-1. Fastest Run-Length Decoder: Ultra-optimized Python 3.13 with custom C-extension via Cython - 3.2ms CPU time, 12 lines of code
-2. One-Pass RLE Decoder: Zero-allocation implementation using bytearray buffer - 4.1ms CPU time, 15 lines of code
-3. Binary-First Approach: Pre-parses input into bit-level representation before decoding - 3.8ms CPU time, 18 lines of code
-4. Structured Buffer Approach: Uses memory-mapped files for zero-copy decoding - 3.5ms CPU time, 14 lines of code
-5. Vectorized Processing: Uses NumPy arrays for bulk byte processing - 4.3ms CPU time, 22 lines of code
-6. Recursive Descent Parser: Uses recursive descent for structured parsing - 4.7ms CPU time, 20 lines of code
-7. State Machine Approach: Uses finite state machine for decoding states - 4.4ms CPU time, 16 lines of code
-7. Huffman-Optimized: Pre-computes Huffman table for common patterns - 3.9ms CPU time, 17 lines of code
-8. Bit-Parallel Processing: Uses bit-level parallelism for simultaneous decoding - 4.0ms CPU time, 19 lines of code
